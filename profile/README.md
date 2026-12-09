@@ -23,4 +23,9 @@ Issues and improvements are welcome. When reporting problems, include the projec
 ## Links
 
 - Organization: [github.com/albachat](https://github.com/albachat)
-- Website: [chat.zemra.org](https://chat.zemra.org)
+- Website: [zemra.org](https://zemra.org)
+- Chat: [chat.zemra.org](https://chat.zemra.org)
+- KiwiIRC: [app.zemra.org](https://app.zemra.org)
+- TheLounge: [lounge.zemra.org](https://lounge.zemra.org)
+- WebChat: [chat.zemra.org//webchat.html](https://chat.zemra.org/webchat.html)
+- FAQ: [chat.zemra.org/pyetje](https://chat.zemra.org/pyetje)
