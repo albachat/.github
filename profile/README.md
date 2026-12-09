@@ -31,4 +31,3 @@ Issues and improvements are welcome. When reporting problems, include the projec
 - FAQ: [chat.zemra.org/pyetje](https://chat.zemra.org/pyetje)
 - Unreal Panel [unreal.zemra.org](https://unreal.zemra.org/)
 - Anope Panel: [login.zemra.org](https://login.zemra.org) 
-- 
